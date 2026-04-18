@@ -22,7 +22,7 @@ services:
         condition: service_started
 
   db:
-    image: postgres:17
+    image: postgres:17-alpine
     restart: always
     environment:
       POSTGRES_USER: postgres
